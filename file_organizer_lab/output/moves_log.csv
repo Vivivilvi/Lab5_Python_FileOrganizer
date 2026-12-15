@@ -1,0 +1,6 @@
+source,target,applied
+tests_data\tiny\a.txt,output\organized\Documents\a.txt,False
+tests_data\tiny\b.txt,output\organized\Documents\b.txt,False
+tests_data\tiny\empty.txt,output\organized\Documents\empty.txt,False
+tests_data\tiny\IMG_2041.jpg,output\organized\Images\IMG_2041.jpg,False
+tests_data\tiny\photo (1).jpg,output\organized\Images\photo (1).jpg,False
